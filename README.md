@@ -10,7 +10,7 @@ I'm interested in internships and early-career opportunities in investment data,
 
 | Project | Question or problem | Evidence available here |
 | --- | --- | --- |
-| [Liquidity-aware volatility forecasting](projects/dynamic-volatility-forecasting/) | Does model performance vary with stock liquidity? | Team research case study, reported model-comparison results and limitations |
+| [Liquidity-aware volatility forecasting](projects/dynamic-volatility-forecasting/) | Does model performance vary with stock liquidity? | [Interactive HTML demo](https://ji1isu.github.io/FINANCE8APP/final_tool_v4.html), team research case study and reported model-comparison results |
 | [LLM conversation triage](projects/llm-conversation-triage/) | How can unstructured conversations support issue prioritisation? | Sanitised internship code, synthetic example and methodology summary |
 | [Urban accessibility analysis](projects/urban-accessibility/) | How can geographic and tabular sources support regional comparisons? | Python/PostGIS notebook, dependency list and data requirements |
 
