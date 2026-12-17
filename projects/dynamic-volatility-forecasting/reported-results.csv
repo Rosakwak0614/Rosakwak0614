@@ -1,0 +1,6 @@
+comparison,count,total,interpretation
+regime recommendation matches empirical winner,52,60,model-selection agreement
+GARCH-family wins liquid group,19,20,reported stock-level winner count
+LightGBM wins illiquid group,20,20,reported stock-level winner count
+LightGBM exact winner mixed group,13,20,winner across all candidate models
+LightGBM beats GARCH baseline mixed group,16,20,pairwise comparison only

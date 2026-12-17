@@ -1,0 +1,12 @@
+pandas
+numpy
+geopandas
+shapely
+sqlalchemy>=2
+geoalchemy2
+psycopg2-binary
+matplotlib
+seaborn
+scipy
+requests
+jupyterlab
