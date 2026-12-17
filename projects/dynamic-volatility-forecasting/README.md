@@ -1,6 +1,8 @@
 # Liquidity-Aware Volatility Forecasting
 
-**Academic team project · Python, LightGBM, GARCH-family models · Report-based case study**
+**Academic team project · Python, LightGBM, GARCH-family models · Interactive HTML prototype and research case study**
+
+**[Launch interactive HTML prototype →](https://ji1isu.github.io/FINANCE8APP/final_tool_v4.html)**
 
 ## Research question
 
@@ -27,7 +29,14 @@ These results are transcribed from the team report. Model-training code and orig
 
 ## Demonstration
 
-[Team dashboard prototype](https://ji1isu.github.io/FINANCE8APP/final_tool_v4.html).
+The team's browser-based prototype includes:
+
+- **Overview:** liquidity regimes and model-selection context.
+- **Stock Analysis:** stock-level results and forecast visualisations.
+- **Pipeline Comparison:** comparison of forecasting approaches.
+- **Session Lookup:** CSV upload, regime classification and proxy-forecast scoring with QLIKE and MSE.
+
+For the upload demonstration, supply `time_bucket`, `BidAskSpread_mean` (relative spread as a raw decimal) and `RV` (realised variance) at the expected 10-minute bucket frequency.
 
 The upload evaluator uses JavaScript proxy engines; its scores are not the Python research pipeline's validated results. Inputs must match the intended frequency and units. Daily High–Low ranges and absolute daily returns are not substitutes for bid–ask spreads and realised variance for empirical validation.
 
