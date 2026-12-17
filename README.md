@@ -13,6 +13,7 @@ I'm interested in internships and early-career opportunities in investment data,
 | [Liquidity-aware volatility forecasting](projects/dynamic-volatility-forecasting/) | Does model performance vary with stock liquidity? | [Interactive HTML demo](https://ji1isu.github.io/FINANCE8APP/final_tool_v4.html), team research case study and reported model-comparison results |
 | [LLM conversation triage](projects/llm-conversation-triage/) | How can unstructured conversations support issue prioritisation? | Sanitised internship code, synthetic example and methodology summary |
 | [Urban accessibility analysis](projects/urban-accessibility/) | How can geographic and tabular sources support regional comparisons? | Python/PostGIS notebook, dependency list and data requirements |
+| [Activity streaks: randomisation and robustness](projects/fitbit-streak-analysis/) | Are observed activity streaks unusual under a conditional random-order model? | Team notebook; my randomisation test and sensitivity analysis |
 
 The project folders distinguish runnable code, notebooks requiring external data, and report-based case studies. Numerical research results are reported from the original work unless explicitly stated as rerun.
 
